@@ -1,0 +1,4 @@
+analysis,n,accuracy,balanced_accuracy,macro_f1,mcc,roc_auc,pr_auc,sensitivity,specificity
+four_class,528,0.653409,0.414070,0.399241,0.398824,0.815544,,,
+binary_all_6,755,0.600000,0.648600,0.613800,0.303900,0.736500,0.608100,0.845100,0.452200
+binary_excluding_cowpox,689,0.654572,0.683029,0.668524,0.373183,0.785098,0.717444,0.845070,0.520988

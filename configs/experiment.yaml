@@ -1,0 +1,32 @@
+seed: 42
+batch_size: 16
+image_size: [384, 384]
+
+class_names_training_order:
+  - Monkeypox
+  - Chickenpox
+  - Measles
+  - Normal
+
+class_names_reporting_order:
+  - Chickenpox
+  - Measles
+  - Monkeypox
+  - Normal
+
+model:
+  backbone: DenseNet201
+  hidden_units: 256
+  dropout: 0.30
+  num_classes: 4
+  preprocessing: rescale_0_1
+
+external_validation:
+  multiclass_classes:
+    - Chickenpox
+    - Measles
+    - Monkeypox
+    - Normal
+  binary_positive_class: Monkeypox
+  binary_threshold: 0.50
+  bootstrap_iterations: 2000

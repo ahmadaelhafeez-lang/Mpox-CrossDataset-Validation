@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this repository."
+title: "Mpox Cross-Dataset Validation"
+type: software
+version: 1.0.0
+date-released: 2026-07-17
+authors:
+  - family-names: Atef
+    given-names: Zainab
+  - family-names: Kaseb
+    given-names: Mostafa R.
+  - family-names: Farrag
+    given-names: Mohamed Hassan
+  - family-names: Abdelhafeez
+    given-names: Ahmed
+    email: ahmed.abdelhafeez@iu.edu.eg
+repository-code: "https://github.com/ahmadaelhafeez-lang/Mpox-CrossDataset-Validation"
+license: MIT
+keywords:
+  - mpox
+  - monkeypox
+  - external validation
+  - deep learning
+  - medical imaging
+  - domain shift
